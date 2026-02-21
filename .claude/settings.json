@@ -1,0 +1,7 @@
+{
+  "enabledPlugins": {
+    "git-onboarding@git-for-everyone": true,
+    "git-safety@git-for-everyone": true,
+    "git-workflow@git-for-everyone": true
+  }
+}
